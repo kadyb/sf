@@ -1,4 +1,4 @@
-agr_levels = c("constant", "aggregate", "identity")
+agr_levels = c("constant", "aggregate", "identity") 
 
 #' @name st_agr
 #' @details
